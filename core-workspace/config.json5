@@ -1,0 +1,16 @@
+{
+  // OpenClaw Gateway 核心配置
+  // 详见: https://docs.openclaw.ai/gateway/configuration
+  gateway: {
+    port: 18789,
+    // host: "0.0.0.0",
+  },
+  agents: {
+    // 在此定义 Agent 及绑定的技能、工具权限
+  },
+  // 自定义技能路径映射
+  skills: {
+    // "ppt-generator": "../../custom-skills/ppt-generator/SKILL.md",
+    // "blog-manager": "../../custom-skills/blog-manager/SKILL.md",
+  },
+}
